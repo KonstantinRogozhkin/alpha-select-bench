@@ -51,3 +51,18 @@ All 30 tasks count equally. The report includes each family, feasibility, policy
 | Development rule | 0.9833 | 100% | 15/15 |
 
 These are deterministic controls. No model ranking, financial performance, or affiliation with Kaggle is implied. See the [full control report](examples/controls.json) and [Harbor verification format](https://docs.harborframework.com/tasks/separate-verifier).
+
+## Response format check
+
+A small model may copy a format example even when it can name a real candidate. We ran the 30 public tasks with three sampled responses each using [SmolLM2-360M-Instruct, MLX 6-bit](https://huggingface.co/mlx-community/SmolLM2-360M-Instruct-6bit/tree/642affd1f9e387d1b56c745894afc83795aebe1d). The first instruction used a literal JSON example. After observing how often the model copied the placeholder, we tried describing the output in words. Both arms used direct chat without tools and identical per-task seeds. The Harbor file tasks above remain frozen.
+
+| Wording | Attempts | Invalid format | Literal ID | Feasible | Correct | Score |
+|---|---:|---:|---:|---:|---:|---:|
+| JSON example | 90 | 1 | 84 | 5 | 3 | 0.0365 |
+| Written description | 90 | 26 | 0 | 57 | 19 | 0.2444 |
+
+The second wording produced more feasible actions and more formatting errors. This post-hoc check measures sensitivity in one small model. The 90 replies per arm share 30 tasks. They do not support a general model ranking. Report format compliance and feasibility separately from decision accuracy. Test future prompt changes on fresh tasks and models.
+
+Rescore the [action record](examples/format-check.json) offline with `python3 -m alphaselect.format_check`. Each array follows seed order 111, 222, 333. A null means there was no single string action in a valid response. Every attempt counts. Neither weights nor credentials are needed for replay.
+
+For a new local generation on Apple silicon, use the linked snapshot in a separate environment with Python 3.11, mlx 0.31.0, mlx-lm 0.30.5 and transformers 5.0.0rc3. Run `HF_HUB_OFFLINE=1 python3 -m alphaselect.format_check --weights /path/to/local/snapshot`. Each prompt uses the tokenizer chat template, temperature 0.2, at most 48 new tokens and a fresh seed equal to 100 times the repeat seed plus the zero-based task index. Generation may vary across hardware or library versions. No response is repaired or retried.
