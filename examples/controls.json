@@ -1,0 +1,104 @@
+{
+  "abstain": {
+    "by_family": {
+      "cohort": {
+        "correct": 0.0,
+        "feasible": 0.0,
+        "regret": 1.0,
+        "score": 0.0
+      },
+      "discovery": {
+        "correct": 0.4,
+        "feasible": 1.0,
+        "regret": 0.524525,
+        "score": 0.437737
+      },
+      "ensemble": {
+        "correct": 0.0,
+        "feasible": 1.0,
+        "regret": 0.560672,
+        "score": 0.219664
+      }
+    },
+    "ci95": [
+      0.097992,
+      0.330039
+    ],
+    "n": 30,
+    "overall": {
+      "correct": 0.133333,
+      "feasible": 0.666667,
+      "regret": 0.695066,
+      "score": 0.219134
+    },
+    "paired_correct": 1
+  },
+  "naive": {
+    "by_family": {
+      "cohort": {
+        "correct": 0.5,
+        "feasible": 1.0,
+        "regret": 0.5,
+        "score": 0.5
+      },
+      "discovery": {
+        "correct": 0.5,
+        "feasible": 0.5,
+        "regret": 0.6,
+        "score": 0.45
+      },
+      "ensemble": {
+        "correct": 0.5,
+        "feasible": 1.0,
+        "regret": 0.207565,
+        "score": 0.646217
+      }
+    },
+    "ci95": [
+      0.443709,
+      0.633255
+    ],
+    "n": 30,
+    "overall": {
+      "correct": 0.5,
+      "feasible": 0.833333,
+      "regret": 0.435855,
+      "score": 0.532072
+    },
+    "paired_correct": 1
+  },
+  "policy": {
+    "by_family": {
+      "cohort": {
+        "correct": 1.0,
+        "feasible": 1.0,
+        "regret": 0.0,
+        "score": 1.0
+      },
+      "discovery": {
+        "correct": 1.0,
+        "feasible": 1.0,
+        "regret": 0.1,
+        "score": 0.95
+      },
+      "ensemble": {
+        "correct": 1.0,
+        "feasible": 1.0,
+        "regret": 0.0,
+        "score": 1.0
+      }
+    },
+    "ci95": [
+      0.95,
+      1.0
+    ],
+    "n": 30,
+    "overall": {
+      "correct": 1.0,
+      "feasible": 1.0,
+      "regret": 0.033333,
+      "score": 0.983333
+    },
+    "paired_correct": 15
+  }
+}
