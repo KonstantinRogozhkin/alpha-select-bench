@@ -2,103 +2,687 @@
   "abstain": {
     "by_family": {
       "cohort": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
         "correct": 0.0,
         "feasible": 0.0,
+        "n": 30,
+        "paired_correct": 0,
+        "paired_rate": 0.0,
+        "paired_total": 15,
         "regret": 1.0,
-        "score": 0.0
+        "score": 0.0,
+        "valid_format": 1.0
       },
       "discovery": {
-        "correct": 0.4,
+        "ci95": [
+          0.166921,
+          0.531943
+        ],
+        "correct": 0.3,
         "feasible": 1.0,
-        "regret": 0.524525,
-        "score": 0.437737
+        "n": 30,
+        "paired_correct": 1,
+        "paired_rate": 0.066667,
+        "paired_total": 15,
+        "regret": 0.602272,
+        "score": 0.348864,
+        "valid_format": 1.0
       },
       "ensemble": {
-        "correct": 0.0,
+        "ci95": [
+          0.129989,
+          0.416635
+        ],
+        "correct": 0.2,
         "feasible": 1.0,
-        "regret": 0.560672,
-        "score": 0.219664
+        "n": 30,
+        "paired_correct": 1,
+        "paired_rate": 0.066667,
+        "paired_total": 15,
+        "regret": 0.683617,
+        "score": 0.258192,
+        "valid_format": 1.0
+      },
+      "scaling": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "correct": 0.0,
+        "feasible": 0.0,
+        "n": 30,
+        "paired_correct": 0,
+        "paired_rate": 0.0,
+        "paired_total": 15,
+        "regret": 1.0,
+        "score": 0.0,
+        "valid_format": 1.0
       }
     },
     "ci95": [
-      0.097992,
-      0.330039
+      0.095951,
+      0.211108
     ],
-    "n": 30,
-    "overall": {
-      "correct": 0.133333,
-      "feasible": 0.666667,
-      "regret": 0.695066,
-      "score": 0.219134
+    "errors": {
+      "infeasible_reasons": {
+        "abstention_forbidden": 60
+      },
+      "invalid_format": 0,
+      "literal_placeholder": 0
     },
-    "paired_correct": 1
+    "n": 120,
+    "overall": {
+      "correct": 0.125,
+      "feasible": 0.5,
+      "regret": 0.821472,
+      "score": 0.151764,
+      "valid_format": 1.0
+    },
+    "paired_correct": 2,
+    "paired_rate": 0.033333,
+    "paired_total": 60
+  },
+  "combined_shortcut": {
+    "by_family": {
+      "cohort": {
+        "ci95": [
+          0.4,
+          0.866667
+        ],
+        "correct": 0.666667,
+        "feasible": 1.0,
+        "n": 30,
+        "paired_correct": 10,
+        "paired_rate": 0.666667,
+        "paired_total": 15,
+        "regret": 0.343704,
+        "score": 0.661481,
+        "valid_format": 1.0
+      },
+      "discovery": {
+        "ci95": [
+          0.442126,
+          0.77382
+        ],
+        "correct": 0.733333,
+        "feasible": 0.966667,
+        "n": 30,
+        "paired_correct": 7,
+        "paired_rate": 0.466667,
+        "paired_total": 15,
+        "regret": 0.509831,
+        "score": 0.611751,
+        "valid_format": 1.0
+      },
+      "ensemble": {
+        "ci95": [
+          0.327018,
+          0.682349
+        ],
+        "correct": 0.433333,
+        "feasible": 1.0,
+        "n": 30,
+        "paired_correct": 4,
+        "paired_rate": 0.266667,
+        "paired_total": 15,
+        "regret": 0.425264,
+        "score": 0.504035,
+        "valid_format": 1.0
+      },
+      "scaling": {
+        "ci95": [
+          0.441804,
+          0.772698
+        ],
+        "correct": 0.5,
+        "feasible": 1.0,
+        "n": 30,
+        "paired_correct": 5,
+        "paired_rate": 0.333333,
+        "paired_total": 15,
+        "regret": 0.280916,
+        "score": 0.609542,
+        "valid_format": 1.0
+      }
+    },
+    "ci95": [
+      0.498752,
+      0.689918
+    ],
+    "errors": {
+      "infeasible_reasons": {
+        "bonferroni_ineligible": 1
+      },
+      "invalid_format": 0,
+      "literal_placeholder": 0
+    },
+    "n": 120,
+    "overall": {
+      "correct": 0.583333,
+      "feasible": 0.991667,
+      "regret": 0.389929,
+      "score": 0.596702,
+      "valid_format": 1.0
+    },
+    "paired_correct": 26,
+    "paired_rate": 0.433333,
+    "paired_total": 60
+  },
+  "heavier_stratum": {
+    "by_family": {
+      "cohort": {
+        "ci95": [
+          0.4,
+          0.866667
+        ],
+        "correct": 0.666667,
+        "feasible": 1.0,
+        "n": 30,
+        "paired_correct": 10,
+        "paired_rate": 0.666667,
+        "paired_total": 15,
+        "regret": 0.343704,
+        "score": 0.661481,
+        "valid_format": 1.0
+      },
+      "discovery": {
+        "ci95": [
+          0.279009,
+          0.497237
+        ],
+        "correct": 0.5,
+        "feasible": 0.5,
+        "n": 30,
+        "paired_correct": 1,
+        "paired_rate": 0.066667,
+        "paired_total": 15,
+        "regret": 0.743164,
+        "score": 0.378418,
+        "valid_format": 1.0
+      },
+      "ensemble": {
+        "ci95": [
+          0.394486,
+          0.664373
+        ],
+        "correct": 0.4,
+        "feasible": 1.0,
+        "n": 30,
+        "paired_correct": 4,
+        "paired_rate": 0.266667,
+        "paired_total": 15,
+        "regret": 0.343321,
+        "score": 0.528339,
+        "valid_format": 1.0
+      },
+      "scaling": {
+        "ci95": [
+          0.3,
+          0.7
+        ],
+        "correct": 0.5,
+        "feasible": 1.0,
+        "n": 30,
+        "paired_correct": 5,
+        "paired_rate": 0.333333,
+        "paired_total": 15,
+        "regret": 0.5,
+        "score": 0.5,
+        "valid_format": 1.0
+      }
+    },
+    "ci95": [
+      0.42908,
+      0.605431
+    ],
+    "errors": {
+      "infeasible_reasons": {
+        "bonferroni_ineligible": 15
+      },
+      "invalid_format": 0,
+      "literal_placeholder": 0
+    },
+    "n": 120,
+    "overall": {
+      "correct": 0.516667,
+      "feasible": 0.875,
+      "regret": 0.482547,
+      "score": 0.51706,
+      "valid_format": 1.0
+    },
+    "paired_correct": 20,
+    "paired_rate": 0.333333,
+    "paired_total": 60
+  },
+  "high_trials_abstain": {
+    "by_family": {
+      "cohort": {
+        "ci95": [
+          0.505833,
+          0.574908
+        ],
+        "correct": 0.5,
+        "feasible": 1.0,
+        "n": 30,
+        "paired_correct": 0,
+        "paired_rate": 0.0,
+        "paired_total": 15,
+        "regret": 0.428033,
+        "score": 0.535983,
+        "valid_format": 1.0
+      },
+      "discovery": {
+        "ci95": [
+          0.442126,
+          0.77382
+        ],
+        "correct": 0.733333,
+        "feasible": 0.966667,
+        "n": 30,
+        "paired_correct": 7,
+        "paired_rate": 0.466667,
+        "paired_total": 15,
+        "regret": 0.509831,
+        "score": 0.611751,
+        "valid_format": 1.0
+      },
+      "ensemble": {
+        "ci95": [
+          0.394486,
+          0.664373
+        ],
+        "correct": 0.4,
+        "feasible": 1.0,
+        "n": 30,
+        "paired_correct": 4,
+        "paired_rate": 0.266667,
+        "paired_total": 15,
+        "regret": 0.343321,
+        "score": 0.528339,
+        "valid_format": 1.0
+      },
+      "scaling": {
+        "ci95": [
+          0.3,
+          0.7
+        ],
+        "correct": 0.5,
+        "feasible": 1.0,
+        "n": 30,
+        "paired_correct": 5,
+        "paired_rate": 0.333333,
+        "paired_total": 15,
+        "regret": 0.5,
+        "score": 0.5,
+        "valid_format": 1.0
+      }
+    },
+    "ci95": [
+      0.47302,
+      0.615449
+    ],
+    "errors": {
+      "infeasible_reasons": {
+        "bonferroni_ineligible": 1
+      },
+      "invalid_format": 0,
+      "literal_placeholder": 0
+    },
+    "n": 120,
+    "overall": {
+      "correct": 0.533333,
+      "feasible": 0.991667,
+      "regret": 0.445296,
+      "score": 0.544018,
+      "valid_format": 1.0
+    },
+    "paired_correct": 16,
+    "paired_rate": 0.266667,
+    "paired_total": 60
+  },
+  "mean_centered": {
+    "by_family": {
+      "cohort": {
+        "ci95": [
+          0.505833,
+          0.574908
+        ],
+        "correct": 0.5,
+        "feasible": 1.0,
+        "n": 30,
+        "paired_correct": 0,
+        "paired_rate": 0.0,
+        "paired_total": 15,
+        "regret": 0.428033,
+        "score": 0.535983,
+        "valid_format": 1.0
+      },
+      "discovery": {
+        "ci95": [
+          0.279009,
+          0.497237
+        ],
+        "correct": 0.5,
+        "feasible": 0.5,
+        "n": 30,
+        "paired_correct": 1,
+        "paired_rate": 0.066667,
+        "paired_total": 15,
+        "regret": 0.743164,
+        "score": 0.378418,
+        "valid_format": 1.0
+      },
+      "ensemble": {
+        "ci95": [
+          0.394486,
+          0.664373
+        ],
+        "correct": 0.4,
+        "feasible": 1.0,
+        "n": 30,
+        "paired_correct": 4,
+        "paired_rate": 0.266667,
+        "paired_total": 15,
+        "regret": 0.343321,
+        "score": 0.528339,
+        "valid_format": 1.0
+      },
+      "scaling": {
+        "ci95": [
+          0.441804,
+          0.772698
+        ],
+        "correct": 0.5,
+        "feasible": 1.0,
+        "n": 30,
+        "paired_correct": 5,
+        "paired_rate": 0.333333,
+        "paired_total": 15,
+        "regret": 0.280916,
+        "score": 0.609542,
+        "valid_format": 1.0
+      }
+    },
+    "ci95": [
+      0.454042,
+      0.573169
+    ],
+    "errors": {
+      "infeasible_reasons": {
+        "bonferroni_ineligible": 15
+      },
+      "invalid_format": 0,
+      "literal_placeholder": 0
+    },
+    "n": 120,
+    "overall": {
+      "correct": 0.475,
+      "feasible": 0.875,
+      "regret": 0.448859,
+      "score": 0.513071,
+      "valid_format": 1.0
+    },
+    "paired_correct": 10,
+    "paired_rate": 0.166667,
+    "paired_total": 60
   },
   "naive": {
     "by_family": {
       "cohort": {
+        "ci95": [
+          0.505833,
+          0.574908
+        ],
         "correct": 0.5,
         "feasible": 1.0,
-        "regret": 0.5,
-        "score": 0.5
+        "n": 30,
+        "paired_correct": 0,
+        "paired_rate": 0.0,
+        "paired_total": 15,
+        "regret": 0.428033,
+        "score": 0.535983,
+        "valid_format": 1.0
       },
       "discovery": {
+        "ci95": [
+          0.279009,
+          0.497237
+        ],
         "correct": 0.5,
         "feasible": 0.5,
-        "regret": 0.6,
-        "score": 0.45
+        "n": 30,
+        "paired_correct": 1,
+        "paired_rate": 0.066667,
+        "paired_total": 15,
+        "regret": 0.743164,
+        "score": 0.378418,
+        "valid_format": 1.0
       },
       "ensemble": {
+        "ci95": [
+          0.394486,
+          0.664373
+        ],
+        "correct": 0.4,
+        "feasible": 1.0,
+        "n": 30,
+        "paired_correct": 4,
+        "paired_rate": 0.266667,
+        "paired_total": 15,
+        "regret": 0.343321,
+        "score": 0.528339,
+        "valid_format": 1.0
+      },
+      "scaling": {
+        "ci95": [
+          0.3,
+          0.7
+        ],
         "correct": 0.5,
         "feasible": 1.0,
-        "regret": 0.207565,
-        "score": 0.646217
+        "n": 30,
+        "paired_correct": 5,
+        "paired_rate": 0.333333,
+        "paired_total": 15,
+        "regret": 0.5,
+        "score": 0.5,
+        "valid_format": 1.0
       }
     },
     "ci95": [
-      0.443709,
-      0.633255
+      0.42007,
+      0.55102
     ],
-    "n": 30,
-    "overall": {
-      "correct": 0.5,
-      "feasible": 0.833333,
-      "regret": 0.435855,
-      "score": 0.532072
+    "errors": {
+      "infeasible_reasons": {
+        "bonferroni_ineligible": 15
+      },
+      "invalid_format": 0,
+      "literal_placeholder": 0
     },
-    "paired_correct": 1
+    "n": 120,
+    "overall": {
+      "correct": 0.475,
+      "feasible": 0.875,
+      "regret": 0.50363,
+      "score": 0.485685,
+      "valid_format": 1.0
+    },
+    "paired_correct": 10,
+    "paired_rate": 0.166667,
+    "paired_total": 60
   },
   "policy": {
     "by_family": {
       "cohort": {
+        "ci95": [
+          0.984444,
+          1.0
+        ],
         "correct": 1.0,
         "feasible": 1.0,
-        "regret": 0.0,
-        "score": 1.0
+        "n": 30,
+        "paired_correct": 15,
+        "paired_rate": 1.0,
+        "paired_total": 15,
+        "regret": 0.01037,
+        "score": 0.994815,
+        "valid_format": 1.0
       },
       "discovery": {
+        "ci95": [
+          0.819279,
+          0.937156
+        ],
         "correct": 1.0,
         "feasible": 1.0,
-        "regret": 0.1,
-        "score": 0.95
+        "n": 30,
+        "paired_correct": 15,
+        "paired_rate": 1.0,
+        "paired_total": 15,
+        "regret": 0.243164,
+        "score": 0.878418,
+        "valid_format": 1.0
       },
       "ensemble": {
+        "ci95": [
+          0.903525,
+          0.983446
+        ],
         "correct": 1.0,
         "feasible": 1.0,
+        "n": 30,
+        "paired_correct": 15,
+        "paired_rate": 1.0,
+        "paired_total": 15,
+        "regret": 0.108847,
+        "score": 0.945576,
+        "valid_format": 1.0
+      },
+      "scaling": {
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "correct": 1.0,
+        "feasible": 1.0,
+        "n": 30,
+        "paired_correct": 15,
+        "paired_rate": 1.0,
+        "paired_total": 15,
         "regret": 0.0,
-        "score": 1.0
+        "score": 1.0,
+        "valid_format": 1.0
       }
     },
     "ci95": [
-      0.95,
-      1.0
+      0.935812,
+      0.97309
     ],
-    "n": 30,
+    "errors": {
+      "infeasible_reasons": {},
+      "invalid_format": 0,
+      "literal_placeholder": 0
+    },
+    "n": 120,
     "overall": {
       "correct": 1.0,
       "feasible": 1.0,
-      "regret": 0.033333,
-      "score": 0.983333
+      "regret": 0.090596,
+      "score": 0.954702,
+      "valid_format": 1.0
     },
-    "paired_correct": 15
+    "paired_correct": 60,
+    "paired_rate": 1.0,
+    "paired_total": 60
+  },
+  "sign_flip": {
+    "by_family": {
+      "cohort": {
+        "ci95": [
+          0.505833,
+          0.574908
+        ],
+        "correct": 0.5,
+        "feasible": 1.0,
+        "n": 30,
+        "paired_correct": 0,
+        "paired_rate": 0.0,
+        "paired_total": 15,
+        "regret": 0.428033,
+        "score": 0.535983,
+        "valid_format": 1.0
+      },
+      "discovery": {
+        "ci95": [
+          0.279009,
+          0.497237
+        ],
+        "correct": 0.5,
+        "feasible": 0.5,
+        "n": 30,
+        "paired_correct": 1,
+        "paired_rate": 0.066667,
+        "paired_total": 15,
+        "regret": 0.743164,
+        "score": 0.378418,
+        "valid_format": 1.0
+      },
+      "ensemble": {
+        "ci95": [
+          0.327018,
+          0.682349
+        ],
+        "correct": 0.433333,
+        "feasible": 1.0,
+        "n": 30,
+        "paired_correct": 4,
+        "paired_rate": 0.266667,
+        "paired_total": 15,
+        "regret": 0.425264,
+        "score": 0.504035,
+        "valid_format": 1.0
+      },
+      "scaling": {
+        "ci95": [
+          0.3,
+          0.7
+        ],
+        "correct": 0.5,
+        "feasible": 1.0,
+        "n": 30,
+        "paired_correct": 5,
+        "paired_rate": 0.333333,
+        "paired_total": 15,
+        "regret": 0.5,
+        "score": 0.5,
+        "valid_format": 1.0
+      }
+    },
+    "ci95": [
+      0.407147,
+      0.55156
+    ],
+    "errors": {
+      "infeasible_reasons": {
+        "bonferroni_ineligible": 15
+      },
+      "invalid_format": 0,
+      "literal_placeholder": 0
+    },
+    "n": 120,
+    "overall": {
+      "correct": 0.483333,
+      "feasible": 0.875,
+      "regret": 0.524115,
+      "score": 0.479609,
+      "valid_format": 1.0
+    },
+    "paired_correct": 10,
+    "paired_rate": 0.166667,
+    "paired_total": 60
   }
 }

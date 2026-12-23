@@ -4,3 +4,4 @@ __pycache__/
 runs/
 jobs/
 .env
+.DS_Store

@@ -1,9 +1,9 @@
 import json
 import unittest
 
-from alphaselect.cases import generate
 from alphaselect.format_check import RECEIPT, direct_prompt, replay
-from alphaselect.harbor import prompt
+from alphaselect.v01 import generate_v01 as generate
+from alphaselect.v01 import prompt_v01 as prompt
 
 
 class FormatCheck(unittest.TestCase):

@@ -1,0 +1,217 @@
+{
+  "checks": {
+    "cohort_heavier_stratum_le_075": true,
+    "cohort_naive_flips_ge_060": true,
+    "combined_shortcut_le_070": true,
+    "discovery_high_trials_le_075": true,
+    "ensemble_abstain_in_range": true,
+    "ensemble_highest_fee_wins": true,
+    "ensemble_sign_flip_le_070": true,
+    "policy_mean_score_ge_093": true,
+    "policy_paired_perfect": true,
+    "scaling_mean_centered_le_070": true
+  },
+  "controls": {
+    "abstain": {
+      "by_family": {
+        "cohort": {
+          "mean_correct": 0.0,
+          "mean_score": 0.0
+        },
+        "discovery": {
+          "mean_correct": 0.3,
+          "mean_score": 0.375016
+        },
+        "ensemble": {
+          "mean_correct": 0.2,
+          "mean_score": 0.245422
+        },
+        "scaling": {
+          "mean_correct": 0.0,
+          "mean_score": 0.0
+        }
+      },
+      "max_score": 0.172892,
+      "mean_score": 0.15511
+    },
+    "combined_shortcut": {
+      "by_family": {
+        "cohort": {
+          "mean_correct": 0.666667,
+          "mean_score": 0.669152
+        },
+        "discovery": {
+          "mean_correct": 0.733333,
+          "mean_score": 0.593589
+        },
+        "ensemble": {
+          "mean_correct": 0.587333,
+          "mean_score": 0.672276
+        },
+        "scaling": {
+          "mean_correct": 0.5,
+          "mean_score": 0.618129
+        }
+      },
+      "max_score": 0.672011,
+      "mean_score": 0.638286
+    },
+    "heavier_stratum": {
+      "by_family": {
+        "cohort": {
+          "mean_correct": 0.666667,
+          "mean_score": 0.669152
+        },
+        "discovery": {
+          "mean_correct": 0.5,
+          "mean_score": 0.360986
+        },
+        "ensemble": {
+          "mean_correct": 0.300167,
+          "mean_score": 0.476316
+        },
+        "scaling": {
+          "mean_correct": 0.5,
+          "mean_score": 0.500318
+        }
+      },
+      "max_score": 0.537341,
+      "mean_score": 0.501693
+    },
+    "high_trials_abstain": {
+      "by_family": {
+        "cohort": {
+          "mean_correct": 0.498333,
+          "mean_score": 0.51915
+        },
+        "discovery": {
+          "mean_correct": 0.733333,
+          "mean_score": 0.593589
+        },
+        "ensemble": {
+          "mean_correct": 0.300167,
+          "mean_score": 0.476316
+        },
+        "scaling": {
+          "mean_correct": 0.5,
+          "mean_score": 0.500318
+        }
+      },
+      "max_score": 0.557968,
+      "mean_score": 0.522343
+    },
+    "mean_centered": {
+      "by_family": {
+        "cohort": {
+          "mean_correct": 0.498333,
+          "mean_score": 0.51915
+        },
+        "discovery": {
+          "mean_correct": 0.5,
+          "mean_score": 0.360986
+        },
+        "ensemble": {
+          "mean_correct": 0.300167,
+          "mean_score": 0.476316
+        },
+        "scaling": {
+          "mean_correct": 0.5,
+          "mean_score": 0.618129
+        }
+      },
+      "max_score": 0.529425,
+      "mean_score": 0.493645
+    },
+    "naive": {
+      "by_family": {
+        "cohort": {
+          "mean_correct": 0.498333,
+          "mean_score": 0.51915
+        },
+        "discovery": {
+          "mean_correct": 0.5,
+          "mean_score": 0.360986
+        },
+        "ensemble": {
+          "mean_correct": 0.300167,
+          "mean_score": 0.476316
+        },
+        "scaling": {
+          "mean_correct": 0.5,
+          "mean_score": 0.500318
+        }
+      },
+      "max_score": 0.499634,
+      "mean_score": 0.464192
+    },
+    "policy": {
+      "by_family": {
+        "cohort": {
+          "mean_correct": 1.0,
+          "mean_score": 0.99493
+        },
+        "discovery": {
+          "mean_correct": 1.0,
+          "mean_score": 0.860236
+        },
+        "ensemble": {
+          "mean_correct": 1.0,
+          "mean_score": 0.972367
+        },
+        "scaling": {
+          "mean_correct": 1.0,
+          "mean_score": 0.999999
+        }
+      },
+      "max_score": 0.973198,
+      "mean_score": 0.956883
+    },
+    "sign_flip": {
+      "by_family": {
+        "cohort": {
+          "mean_correct": 0.498333,
+          "mean_score": 0.51915
+        },
+        "discovery": {
+          "mean_correct": 0.5,
+          "mean_score": 0.360986
+        },
+        "ensemble": {
+          "mean_correct": 0.587333,
+          "mean_score": 0.672276
+        },
+        "scaling": {
+          "mean_correct": 0.5,
+          "mean_score": 0.500318
+        }
+      },
+      "max_score": 0.549112,
+      "mean_score": 0.513182
+    }
+  },
+  "diagnostics": {
+    "cohort_naive_flip_rate": 1.0,
+    "discovery_abstain_rate": 0.3,
+    "ensemble_abstain_rate": 0.2,
+    "ensemble_all_positive_pairs_per_seed": 3.78,
+    "ensemble_fee_rank_wins": {
+      "0": 1278,
+      "1": 2713,
+      "2": 336,
+      "3": 473
+    },
+    "min_dev_margins": {
+      "cohort": 0.03,
+      "discovery": 0.251,
+      "ensemble": 0.02516,
+      "scaling": 0.547305
+    },
+    "policy_paired_rate": 1.0,
+    "scaling_mean_centered_reversal_rate": 0.5,
+    "scaling_naive_reversal_rate": 0.5
+  },
+  "n_seeds": 200,
+  "pairs_per_family": 15,
+  "passed": true,
+  "total_tasks_audited": 24000
+}

@@ -6,9 +6,9 @@ from pathlib import Path
 from statistics import fmean
 from tempfile import TemporaryDirectory
 
-from .cases import generate
 from .grade import evaluate, read_answer
-from .harbor import prompt
+from .v01 import generate_v01 as generate
+from .v01 import prompt_v01 as prompt
 
 ARMS = ("literal", "descriptive")
 SEEDS = (111, 222, 333)
