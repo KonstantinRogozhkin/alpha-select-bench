@@ -1,6 +1,6 @@
 # AlphaSelectBench · Quant Challenges
 
-Can an AI choose the right model when historical scores come from different populations, correlated ensembles, and undisclosed hypothesis searches? Motivated by [*The Alpha Selection Paradox*](https://github.com/KonstantinRogozhkin/alpha-selection-paradox), **AlphaSelectBench v0.2** is a zero-dependency, contamination-resistant, Harbor- and Kaggle-Benchmarks-ready suite of **120 matched-pair tasks** (60 pairs across 4 families) with isolated Docker verification and a 200-seed anti-shortcut audit.
+Can an AI choose the right model when historical scores come from different populations, correlated ensembles, and undisclosed hypothesis searches? Motivated by [*The Alpha Selection Paradox*](https://github.com/KonstantinRogozhkin/alpha-selection-paradox), **AlphaSelectBench v0.2** ([interactive overview](https://quantchallenges.com/benchmarks/alpha-select-bench)) is a zero-dependency, contamination-resistant, Harbor- and Kaggle-Benchmarks-ready suite of **120 matched-pair tasks** (60 pairs across 4 families) with isolated Docker verification and a 200-seed anti-shortcut audit.
 
 It contains no tournament submissions or live returns.
 
@@ -43,6 +43,8 @@ make pilot-diagnostic  # build 120 diagnostic-track Harbor tasks in runs/public-
 # Optional Docker verification with uv and Harbor 0.28.0
 make oracle
 ```
+
+Verified Harbor 0.28.0 Docker oracle parity on the public v0.2 set: `120 / 120` completed, `0` errors, mean reward **`0.954702`** vs. local `policy` **`0.954702`** (diff `2.07e-7`).
 
 ### Blind Private Evaluation & Multi-Repeat Grading
 
@@ -96,9 +98,9 @@ All **10 / 10** structural audit checks pass (`"passed": true`):
 
 For feasible actions, the reward is half exact agreement with the stated development rule and half normalized future utility: accuracy on 600 new trials (`cohort`), mean held-out latent skill (`scaling`), negative blended MSE net of fee on 60 later dates (`ensemble`), or mean gain on 60 held-out observations (`discovery`). With feasible utilities from `L` to `H`, regret is `(H - U) / (H - L)` (or `0` in a tie), and `score = (correct + 1 - regret) / 2`. Invalid or infeasible actions earn `0` with unit regret. Harbor writes both `/logs/verifier/reward.txt` and `/logs/verifier/details.json`.
 
-## Preserved v0.1 Response Format Check
+## Response format check
 
-The frozen v0.1 `SmolLM2-360M-Instruct` (MLX 6-bit) format-sensitivity receipt ([`examples/format-check.json`](examples/format-check.json)) remains reproducible via `alphaselect/v01.py`:
+The frozen v0.1 `SmolLM2-360M-Instruct` (MLX 6-bit) format-sensitivity receipt ([`examples/format-check.json`](examples/format-check.json)) remains reproducible via `alphaselect/v01.py` (v0.2 replaced the literal `{"action":"ID"}` placeholder with descriptive JSON instructions based on this finding):
 
 | Wording (v0.1 frozen) | Attempts | Invalid format | Literal `ID` | Feasible | Correct | Score |
 |---|---:|---:|---:|---:|---:|---:|

@@ -1,8 +1,16 @@
 [project]
 name = "alpha-select-bench"
 version = "0.2.0"
+description = "AlphaSelectBench v0.2 by Quant Challenges — 120 paired tasks (cohorts, scaling, ensembles, discovery) for Harbor & Kaggle Benchmarks"
+readme = "README.md"
+license = { text = "MIT" }
 requires-python = ">=3.11"
 dependencies = []
+keywords = ["benchmark", "llm-evaluation", "quant", "simpsons-paradox", "harbor", "kaggle"]
+
+[project.urls]
+Homepage = "https://quantchallenges.com/benchmarks/alpha-select-bench"
+Repository = "https://github.com/KonstantinRogozhkin/alpha-select-bench"
 
 [tool.ruff]
 line-length = 100
